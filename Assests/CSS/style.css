@@ -109,8 +109,12 @@ nav li .button:hover {
   height: 90px;
   /* turn the black SVG white */
   /* filter: brightness(0) invert(1);*/
-   animation: bounce 2s infinite; 
-   filter: brightness(0) invert(2);
+  animation: bounce 2s infinite;
+  filter: brightness(0) invert(2);
+}
+
+#image-data {
+  width: 410px;
 }
 
 .hero-orange {
@@ -122,6 +126,7 @@ nav li .button:hover {
   object-position: top;
   margin: 70px auto 0;
   border-radius: 50% 50% 0 0;
+  background: transparent;
 }
 
 @keyframes bounce {
