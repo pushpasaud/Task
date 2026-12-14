@@ -50,6 +50,24 @@ nav {
   font-weight: 900;
   color: var(--white);
 }
+ /* Hide checkbox and hamburger on desktop */
+#menu-toggle {
+    display: none;
+}
+
+.hamburger {
+    display: none;
+    flex-direction: column;
+    gap: 6px;
+    cursor: pointer;
+}
+
+.hamburger span {
+    width: 28px;
+    height: 3px;
+    background-color: white;
+    border-radius: 5px;
+}
 
 nav ul {
   display: flex;
@@ -613,5 +631,48 @@ footer li:hover a {
 
     .social-icons a {
         margin: 0 10px;
+    }
+}
+ 
+ 
+/* Mobile hamburger menu */
+@media screen and (max-width: 500px) {
+
+    nav {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        position: relative;
+    }
+
+    .hamburger {
+        display: flex;
+    }
+
+    nav ul {
+        display: none;
+        position: absolute;
+        top: 85px;
+        left: 5%;
+        width: 90%;
+        flex-direction: column;
+        gap: 25px;
+        padding: 30px;
+        background-color: white;
+        text-align: center;
+        z-index: 100;
+    }
+
+    nav ul a {
+        color: #333;
+    }
+
+    nav ul .button {
+        background-color: #fae98b;
+    }
+
+    /* Show menu when clicked */
+    #menu-toggle:checked ~ ul {
+        display: flex;
     }
 }
